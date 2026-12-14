@@ -48,13 +48,7 @@ Streamlit · pandas · Scrapy · OpenAI
 
 ## 📊 GitHub activity
 
-### 2026 contributions
-
-**156 contributions** (as shown on GitHub on December 14, 2026). [View the live 2026 contribution history](https://github.com/anggaxws?tab=overview&from=2026-01-01&to=2026-12-31#year-list-container).
-
-The card below counts commits specifically; GitHub's contribution total is a different metric.
-
-#### Commit stats
+### 2026 commits
 
 <p align="center">
   <img alt="GitHub stats for anggaxws, filtered to commits from 2026" src="https://github-readme-stats.vercel.app/api?username=anggaxws&amp;commits_year=2026&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent">
