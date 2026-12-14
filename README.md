@@ -1,59 +1,58 @@
-# @anggaxws
+<h1 align="center">Hi, I’m Angga 👋</h1>
+<p align="center">I build web apps and work on Python data projects.</p>
 
-### GitHub profile dashboard
+---
 
-[Repositories](https://github.com/anggaxws?tab=repositories) · [Pinned projects](https://github.com/anggaxws?tab=repositories) · [Followers](https://github.com/anggaxws?tab=followers) · [Activity](https://github.com/anggaxws?tab=overview)
+## 👨‍💻 About me
+
+- I work across the web stack, from TypeScript interfaces to Node.js APIs and databases.
+- I also use Python for data analysis, machine learning, and web scraping.
+
+## 🔗 Find me on GitHub
 
 <p>
-  <a href="https://github.com/anggaxws?tab=repositories">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/anggaxws?style=flat&label=Follow">
-  </a>
-  <a href="https://github.com/anggaxws?tab=repositories">
-    <img alt="Public repositories" src="https://img.shields.io/badge/explore-repositories-0969da?style=flat">
+  <a href="https://github.com/anggaxws">
+    <img alt="Follow @anggaxws on GitHub" src="https://img.shields.io/github/followers/anggaxws?style=flat&amp;label=Follow%20%40anggaxws">
   </a>
 </p>
 
-## Tech stack
+[Repositories](https://github.com/anggaxws?tab=repositories) · [Stars](https://github.com/anggaxws?tab=stars) · [2026 activity](https://github.com/anggaxws?tab=overview&from=2026-01-01&to=2026-12-31#year-list-container)
 
-<p>
-  <img alt="HTML, CSS, JavaScript, TypeScript, Python, Node.js, React, Next.js, Svelte, Astro, Tailwind CSS, Express, MongoDB, PostgreSQL, Prisma, Docker, Supabase, and GraphQL" src="https://skillicons.dev/icons?i=html,css,js,ts,py,nodejs,react,nextjs,svelte,astro,tailwind,express,mongodb,postgres,prisma,docker,supabase,graphql&perline=9">
+---
+
+## 🛠️ Languages and tools
+
+### Frontend
+
+<img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Svelte, Astro, and Tailwind CSS" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,svelte,astro,tailwind">
+
+### Backend and APIs
+
+<img alt="Node.js, Express, and GraphQL" src="https://skillicons.dev/icons?i=nodejs,express,graphql">
+
+Socket.IO
+
+### Databases and infrastructure
+
+<img alt="MongoDB, PostgreSQL, Prisma, Supabase, and Docker" src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,supabase,docker">
+
+Drizzle ORM · Snowflake
+
+### Python and data
+
+<img alt="Python and scikit-learn" src="https://skillicons.dev/icons?i=py,sklearn">
+
+Streamlit · pandas · Scrapy · OpenAI
+
+---
+
+## 📊 GitHub activity
+
+### 2026 commits
+
+<p align="center">
+  <img alt="GitHub stats for anggaxws, filtered to commits from 2026" src="https://github-readme-stats.vercel.app/api?username=anggaxws&amp;commits_year=2026&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent">
+  <img alt="Most-used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggaxws&amp;layout=compact&amp;hide_border=true&amp;theme=transparent">
 </p>
 
-<details>
-  <summary>More tools used in my projects</summary>
-
-  Python/data: Streamlit, pandas, scikit-learn, Scrapy, OpenAI, Snowflake
-
-  Other: Drizzle ORM, Socket.IO
-</details>
-
-## GitHub stats
-
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/anggaxws?tab=repositories">
-        <img alt="GitHub stats for anggaxws" src="https://github-readme-stats.vercel.app/api?username=anggaxws&show_icons=true&hide_border=true&theme=transparent">
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/anggaxws?tab=repositories">
-        <img alt="Most-used languages for anggaxws" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggaxws&layout=compact&hide_border=true&theme=transparent">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary>What do these cards show?</summary>
-
-  The stats and language cards are generated from public GitHub activity. Language percentages describe code in repositories and are not a measure of skill.
-</details>
-
-<details>
-  <summary>Explore my GitHub</summary>
-
-  - [Browse repositories](https://github.com/anggaxws?tab=repositories)
-  - [See starred projects](https://github.com/anggaxws?tab=stars)
-  - [View contribution activity](https://github.com/anggaxws?tab=overview)
-</details>
+[2026 contribution history](https://github.com/anggaxws?tab=overview&from=2026-01-01&to=2026-12-31#year-list-container) · [GitHub achievements](https://github.com/anggaxws?tab=achievements)
