@@ -46,7 +46,7 @@ Streamlit · pandas · Scrapy · OpenAI
 
 ---
 
-## 📊 GitHub activity
+## GitHub activity
 
 ### 2026 commits
 
