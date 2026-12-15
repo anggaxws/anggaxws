@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Angga 👋</h1>
+<h1 align="center">Hi, I’m Ibnu Angga Wibisono 👋</h1>
 <p align="center">I build web apps and work on Python data projects.</p>
 
 ---
