@@ -3,12 +3,12 @@
 
 ---
 
-## 👨‍💻 About me
+## About me
 
 - I work across the web stack, from TypeScript interfaces to Node.js APIs and databases.
 - I also use Python for data analysis, machine learning, and web scraping.
 
-## 🔗 Find me on GitHub
+## Find me on GitHub
 
 <p>
   <a href="https://github.com/anggaxws">
@@ -20,7 +20,7 @@
 
 ---
 
-## 🛠️ Languages and tools
+## Languages and tools
 
 ### Frontend
 
