@@ -1,12 +1,14 @@
 <h1 align="center">Hi, I’m Ibnu Angga Wibisono 👋</h1>
-<p align="center">I build web apps and work on Python data projects.</p>
+<p align="center">I turn business problems into practical solutions through data, software, and automation.</p>
 
 ---
 
 ## About me
 
-- I work across the web stack, from TypeScript interfaces to Node.js APIs and databases.
-- I also use Python for data analysis, machine learning, and web scraping.
+- I work on data analysis, business process automation, and database management.
+- I use Python, SQL, Power BI and Excel to process, analyze, and visualize data.
+- I build web applications and internal tools to solve real-world business problems.
+- I'm currently exploring software engineering, data engineering, system design, and machine learning.
 
 ## Find me on GitHub
 
