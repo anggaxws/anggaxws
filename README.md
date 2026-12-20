@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Ibnu Angga Wibisono 👋</h1>
+<h1 align="center">Hi, I’m Angga Wibisono 👋</h1>
 <p align="center">I turn business problems into practical solutions through data, software, and automation.</p>
 
 ---
