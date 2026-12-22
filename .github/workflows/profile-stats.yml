@@ -1,0 +1,80 @@
+name: Profile stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-stats.yml']
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.repository == 'anggaxws/anggaxws' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Sum GitHub contributions by calendar year
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          PUBLIC_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, urllib.request
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          token = os.environ.get('PROFILE_TOKEN') or os.environ['PUBLIC_TOKEN']
+          def query(fields):
+              body = json.dumps({'query': '{ user(login:"anggaxws") { '+fields+' } }'})
+              req = urllib.request.Request('https://api.github.com/graphql', body.encode(),
+                  {'Authorization': 'Bearer '+token, 'Content-Type': 'application/json'})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  result = json.load(response)
+              if result.get('errors'):
+                  raise RuntimeError('GitHub query failed. Check token permissions and API limits.')
+              return result['data']['user']
+
+          now = datetime.datetime.now(datetime.timezone.utc)
+          start = int(query('createdAt')['createdAt'][:4])
+          fields = ['totalCommitContributions', 'totalPullRequestContributions',
+                    'totalIssueContributions', 'totalPullRequestReviewContributions']
+          totals = [0]*4
+          for year in range(start, now.year+1):
+              end = now.strftime('%Y-%m-%dT%H:%M:%SZ') if year == now.year else f'{year}-12-31T23:59:59Z'
+              args = f'from:"{year}-01-01T00:00:00Z",to:"{end}"'
+              data = query('contributionsCollection('+args+') { '+' '.join(fields)+' }')['contributionsCollection']
+              totals = [v+data[k] for v,k in zip(totals,fields)]
+          if not totals[0]:
+              raise RuntimeError('Empty commit count. Keeping previous card.')
+          labels = ['Commits', 'Pull requests', 'Issues opened', 'Code reviews']
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="370" height="165" viewBox="0 0 370 165">',
+                 '<title>All-time GitHub contributions for anggaxws</title>',
+                 '<g font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="#718ba4">',
+                 '<text x="15" y="29" font-size="18" fill="#2581e8">All-time contributions</text>']
+          for i,(label,n) in enumerate(zip(labels,totals)):
+              y = 61+i*28
+              svg.append(f'<circle cx="20" cy="{y-5}" r="4" fill="#2581e8"/>')
+              svg.append(f'<text x="35" y="{y}" font-size="15">{label}</text>')
+              svg.append(f'<text x="335" y="{y}" text-anchor="end" font-size="15">{n:,}</text>')
+          card = '\n'.join(svg+['</g></svg>',''])
+          ET.fromstring(card)
+          readme = Path('README.md')
+          old = 'https://github-readme-stats.vercel.app/api?username=anggaxws&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent'
+          target = 'profile/stats.svg'
+          md = readme.read_text().replace(old,target)
+          if f'src="{target}"' not in md:
+              raise RuntimeError('README stats URL changed. Review before updating.')
+          Path('profile').mkdir(exist_ok=True)
+          Path(target).write_text(card)
+          readme.write_text(md)
+          PY
+      - name: Publish changed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/stats.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh all-time GitHub contributions"
+          git push
