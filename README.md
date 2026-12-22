@@ -50,11 +50,11 @@ Streamlit · pandas · Scrapy · OpenAI
 
 ## GitHub activity
 
-### 2026 commits
+### Commits
 
 <p align="center">
-  <img alt="GitHub stats for anggaxws, filtered to commits from 2026" src="https://github-readme-stats.vercel.app/api?username=anggaxws&amp;commits_year=2026&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent">
+<img alt="GitHub stats for anggaxws" src="https://github-readme-stats.vercel.app/api?username=anggaxws&amp;include_all_commits=true&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent">
   <img alt="Most-used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggaxws&amp;layout=compact&amp;hide_border=true&amp;theme=transparent">
 </p>
 
-[2026 contribution history](https://github.com/anggaxws?tab=overview&from=2026-01-01&to=2026-12-31#year-list-container) · [GitHub achievements](https://github.com/anggaxws?tab=achievements)
+[Contribution history](https://github.com/anggaxws#year-list-container) · [GitHub achievements](https://github.com/anggaxws?tab=achievements)
