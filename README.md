@@ -53,7 +53,7 @@ Streamlit · pandas · Scrapy · OpenAI
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" alt="GitHub stats for anggaxws" src="https://github-readme-stats.vercel.app/api?username=anggaxws&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent">
+  <img height="165" alt="GitHub stats for anggaxws" src="profile/stats.svg">
   <img height="165" alt="Most-used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggaxws&amp;layout=compact&amp;hide_border=true&amp;theme=transparent">
 </p>
 
